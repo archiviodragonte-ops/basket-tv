@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-11-29T01:21:58+00:00",
+  "updated_at": "2026-11-29T08:51:54+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -8125,6 +8125,16 @@
     {
       "date": "2026-11-29",
       "time": "18:00",
+      "home": "UEB Gesteco Cividale",
+      "away": "RSR Sebastiani Rieti",
+      "competition": "A2",
+      "competition_label": "Serie A2",
+      "watch": "LNP Pass",
+      "source": "LNP web"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "18:00",
       "home": "Valtur Brindisi",
       "away": "UEB Gesteco Cividale",
       "competition": "A2",
@@ -8225,6 +8235,16 @@
     {
       "date": "2026-11-29",
       "time": "18:00",
+      "home": "SAE Scientifica-Soevis Legnano Knights",
+      "away": "Siaz Basket Piazza Armerina",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP web"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "18:00",
       "home": "Solbat Golfo Piombino",
       "away": "Luiss Roma",
       "competition": "B",
@@ -8295,16 +8315,6 @@
     {
       "date": "2026-11-29",
       "time": "",
-      "home": "UEB Gesteco Cividale",
-      "away": "RSR Sebastiani Rieti",
-      "competition": "A2",
-      "competition_label": "Serie A2",
-      "watch": "LNP Pass",
-      "source": "LNP PDF fallback"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "",
       "home": "Wegreenit Urania Milano",
       "away": "Sella Cento",
       "competition": "A2",
@@ -8337,16 +8347,6 @@
       "time": "",
       "home": "Paffoni Fulgor Basket Omegna",
       "away": "TAV Treviglio Brianza Basket",
-      "competition": "B",
-      "competition_label": "Serie B Nazionale",
-      "watch": "LNP Pass",
-      "source": "LNP PDF fallback"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "",
-      "home": "SAE Scientifica-Soevis Legnano Knights",
-      "away": "Siaz Basket Piazza Armerina",
       "competition": "B",
       "competition_label": "Serie B Nazionale",
       "watch": "LNP Pass",
@@ -9815,6 +9815,16 @@
       "time": "20:00",
       "home": "BC Roma",
       "away": "Tezenis Verona",
+      "competition": "LBA",
+      "competition_label": "LBA Serie A",
+      "watch": "Programmazione TV da definire",
+      "source": "FIP risultati ufficiali"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "16:00",
+      "home": "Armani Olimpia Milano",
+      "away": "Maxima Roma",
       "competition": "LBA",
       "competition_label": "LBA Serie A",
       "watch": "Programmazione TV da definire",
@@ -22359,19 +22369,19 @@
     }
   ],
   "source_report": [
-    "FIP Serie A: 9 gare, orari=9; crawler=5 pagine=500",
+    "FIP Serie A: 10 gare, orari=10; crawler=5 pagine=500",
     "FIP A2: 9 gare, orari=9; crawler=5 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=11 crawler=389 pagine=500",
-    "LNP B: calendario=0 squadre=0 news=0 crawler=550 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=11 crawler=390 pagine=500",
+    "LNP B: calendario=0 squadre=0 news=0 crawler=551 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
     "EuroLeague ufficiale: 0 gare",
     "EuroCup ufficiale: 0 gare",
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
-    "Orari acquisiti: LBA=22/333, A2=492/608, B=652/782, EUROLEAGUE=380/380, EUROCUP=224/224",
+    "Orari acquisiti: LBA=23/334, A2=493/608, B=653/782, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=239",
-    "ATTENZIONE A2: gare future senza orario=81",
-    "ATTENZIONE B: gare future senza orario=89"
+    "ATTENZIONE A2: gare future senza orario=80",
+    "ATTENZIONE B: gare future senza orario=88"
   ]
 }
