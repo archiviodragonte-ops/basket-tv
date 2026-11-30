@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-11-29T23:31:29+00:00",
+  "updated_at": "2026-11-30T04:35:54+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -22391,7 +22391,7 @@
   "source_report": [
     "FIP Serie A: 10 gare, orari=10; crawler=5 pagine=500",
     "FIP A2: 9 gare, orari=9; crawler=5 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=11 crawler=390 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=11 crawler=389 pagine=500",
     "LNP B: calendario=0 squadre=0 news=0 crawler=551 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
@@ -22401,7 +22401,7 @@
     "Controllo duplicati: 0",
     "Orari acquisiti: LBA=23/334, A2=494/609, B=654/783, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=239",
-    "ATTENZIONE A2: gare future senza orario=80",
-    "ATTENZIONE B: gare future senza orario=88"
+    "ATTENZIONE A2: gare future senza orario=76",
+    "ATTENZIONE B: gare future senza orario=84"
   ]
 }
