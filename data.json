@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-06T23:45:16+00:00",
+  "updated_at": "2026-12-07T04:42:40+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -22520,8 +22520,8 @@
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
     "Orari acquisiti: LBA=26/337, A2=503/617, B=656/784, EUROLEAGUE=380/380, EUROCUP=224/224",
-    "ATTENZIONE LBA: gare future senza orario=239",
-    "ATTENZIONE A2: gare future senza orario=75",
-    "ATTENZIONE B: gare future senza orario=83"
+    "ATTENZIONE LBA: gare future senza orario=231",
+    "ATTENZIONE A2: gare future senza orario=72",
+    "ATTENZIONE B: gare future senza orario=78"
   ]
 }
