@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-11T10:25:51+00:00",
+  "updated_at": "2026-12-12T03:23:53+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -9547,6 +9547,16 @@
       "competition_label": "Serie B Nazionale",
       "watch": "LNP Pass",
       "source": "LNP crawler ufficiale"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "home": "Andrea Costa Imola",
+      "away": "Ristopro Fabriano",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP web"
     },
     {
       "date": "2026-12-13",
@@ -22570,16 +22580,16 @@
   ],
   "source_report": [
     "FIP Serie A: 7 gare, orari=7; crawler=0 pagine=500",
-    "FIP A2: 12 gare, orari=12; crawler=0 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=11 crawler=389 pagine=500",
-    "LNP B: calendario=0 squadre=0 news=29 crawler=549 pagine=500",
+    "FIP A2: 10 gare, orari=10; crawler=0 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=23 crawler=389 pagine=500",
+    "LNP B: calendario=0 squadre=0 news=29 crawler=550 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
     "EuroLeague ufficiale: 0 gare",
     "EuroCup ufficiale: 0 gare",
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
-    "Orari acquisiti: LBA=28/339, A2=508/621, B=656/784, EUROLEAGUE=380/380, EUROCUP=224/224",
+    "Orari acquisiti: LBA=28/339, A2=508/621, B=657/785, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=231",
     "ATTENZIONE A2: gare future senza orario=71",
     "ATTENZIONE B: gare future senza orario=78"
