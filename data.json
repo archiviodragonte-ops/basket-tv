@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-18T15:33:52+00:00",
+  "updated_at": "2026-12-18T20:06:12+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -10737,6 +10737,16 @@
     {
       "date": "2026-12-20",
       "time": "18:00",
+      "home": "Crifo Wines Ruvo di Puglia",
+      "away": "Dole Basket Rimini",
+      "competition": "A2",
+      "competition_label": "Serie A2",
+      "watch": "LNP Pass",
+      "source": "LNP web"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
       "home": "Dole Basket Rimini",
       "away": "Sella Cento",
       "competition": "A2",
@@ -11105,6 +11115,16 @@
       "competition_label": "LBA Serie A",
       "watch": "Programmazione TV da definire",
       "source": "FIP risultati ufficiali"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:00",
+      "home": "Dole Basket Rimini",
+      "away": "Libertas Livorno 1947",
+      "competition": "A2",
+      "competition_label": "Serie A2",
+      "watch": "LNP Pass",
+      "source": "LNP news ufficiali"
     },
     {
       "date": "2026-12-21",
@@ -22691,15 +22711,15 @@
   "source_report": [
     "FIP Serie A: 5 gare, orari=5; crawler=0 pagine=500",
     "FIP A2: 6 gare, orari=6; crawler=0 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=15 crawler=388 pagine=500",
-    "LNP B: calendario=0 squadre=0 news=29 crawler=550 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=12 crawler=389 pagine=500",
+    "LNP B: calendario=0 squadre=0 news=32 crawler=551 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
     "EuroLeague ufficiale: 0 gare",
     "EuroCup ufficiale: 0 gare",
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
-    "Orari acquisiti: LBA=30/341, A2=515/627, B=661/788, EUROLEAGUE=380/380, EUROCUP=224/224",
+    "Orari acquisiti: LBA=30/341, A2=517/629, B=661/788, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=223",
     "ATTENZIONE A2: gare future senza orario=63",
     "ATTENZIONE B: gare future senza orario=69"
