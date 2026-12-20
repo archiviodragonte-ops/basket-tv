@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-19T23:58:16+00:00",
+  "updated_at": "2026-12-20T02:33:54+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -10967,6 +10967,16 @@
     {
       "date": "2026-12-20",
       "time": "20:45",
+      "home": "Consultinvest Loreto Pesaro",
+      "away": "Felice Scandone Avellino",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "RaiSport HD · Rai Play",
+      "source": "LNP web"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:45",
       "home": "Moncada Energy Agrigento",
       "away": "Logiman Orzinuovi",
       "competition": "B",
@@ -11001,16 +11011,6 @@
       "away": "ELAchem Vigevano 1955",
       "competition": "A2",
       "competition_label": "Serie A2",
-      "watch": "LNP Pass",
-      "source": "LNP PDF fallback"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "",
-      "home": "Consultinvest Loreto Pesaro",
-      "away": "Felice Scandone Avellino",
-      "competition": "B",
-      "competition_label": "Serie B Nazionale",
       "watch": "LNP Pass",
       "source": "LNP PDF fallback"
     },
@@ -22712,16 +22712,16 @@
     "FIP Serie A: 5 gare, orari=5; crawler=0 pagine=500",
     "FIP A2: 6 gare, orari=6; crawler=0 pagine=500",
     "LNP A2: calendario=0 squadre=0 news=14 crawler=389 pagine=500",
-    "LNP B: calendario=0 squadre=0 news=18 crawler=550 pagine=500",
+    "LNP B: calendario=0 squadre=0 news=18 crawler=552 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
     "EuroLeague ufficiale: 0 gare",
     "EuroCup ufficiale: 0 gare",
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
-    "Orari acquisiti: LBA=30/341, A2=517/629, B=661/788, EUROLEAGUE=380/380, EUROCUP=224/224",
+    "Orari acquisiti: LBA=30/341, A2=517/629, B=662/788, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=223",
     "ATTENZIONE A2: gare future senza orario=63",
-    "ATTENZIONE B: gare future senza orario=69"
+    "ATTENZIONE B: gare future senza orario=68"
   ]
 }
