@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-22T04:03:00+00:00",
+  "updated_at": "2026-12-22T11:08:34+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -12238,6 +12238,16 @@
     },
     {
       "date": "2027-01-03",
+      "time": "17:00",
+      "home": "Flats Service Fortitudo Bologna",
+      "away": "Gemini Mestre",
+      "competition": "A2",
+      "competition_label": "Serie A2",
+      "watch": "LNP Pass",
+      "source": "LNP crawler ufficiale"
+    },
+    {
+      "date": "2027-01-03",
       "time": "18:00",
       "home": "Crifo Wines Ruvo di Puglia",
       "away": "Dole Basket Rimini",
@@ -12261,16 +12271,6 @@
       "time": "18:00",
       "home": "Ferraroni Juvi Cremona 1952",
       "away": "La T Tecnica Gema Montecatini",
-      "competition": "A2",
-      "competition_label": "Serie A2",
-      "watch": "LNP Pass",
-      "source": "LNP crawler ufficiale"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "18:00",
-      "home": "Flats Service Fortitudo Bologna",
-      "away": "Gemini Mestre",
       "competition": "A2",
       "competition_label": "Serie A2",
       "watch": "LNP Pass",
@@ -13730,6 +13730,16 @@
     },
     {
       "date": "2027-01-17",
+      "time": "17:00",
+      "home": "Infodrive Capo d'Orlando",
+      "away": "Rimadesio Desio",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP crawler ufficiale"
+    },
+    {
+      "date": "2027-01-17",
       "time": "18:00",
       "home": "Crifo Wines Ruvo di Puglia",
       "away": "Unieuro Forlì",
@@ -13823,16 +13833,6 @@
       "time": "18:00",
       "home": "Felice Scandone Avellino",
       "away": "Virtus GVM Roma 1960",
-      "competition": "B",
-      "competition_label": "Serie B Nazionale",
-      "watch": "LNP Pass",
-      "source": "LNP crawler ufficiale"
-    },
-    {
-      "date": "2027-01-17",
-      "time": "18:00",
-      "home": "Infodrive Capo d'Orlando",
-      "away": "Rimadesio Desio",
       "competition": "B",
       "competition_label": "Serie B Nazionale",
       "watch": "LNP Pass",
@@ -15817,6 +15817,16 @@
     {
       "date": "2027-02-07",
       "time": "17:00",
+      "home": "Infodrive Capo d'Orlando",
+      "away": "Logiman Orzinuovi",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP crawler ufficiale"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "17:00",
       "home": "Siaz Basket Piazza Armerina",
       "away": "Rimadesio Desio",
       "competition": "B",
@@ -15939,16 +15949,6 @@
       "time": "18:00",
       "home": "Benacquista Assicurazioni Latina",
       "away": "Luiss Roma",
-      "competition": "B",
-      "competition_label": "Serie B Nazionale",
-      "watch": "LNP Pass",
-      "source": "LNP crawler ufficiale"
-    },
-    {
-      "date": "2027-02-07",
-      "time": "18:00",
-      "home": "Infodrive Capo d'Orlando",
-      "away": "Logiman Orzinuovi",
       "competition": "B",
       "competition_label": "Serie B Nazionale",
       "watch": "LNP Pass",
@@ -22731,7 +22731,7 @@
   "source_report": [
     "FIP Serie A: 3 gare, orari=3; crawler=0 pagine=500",
     "FIP A2: 6 gare, orari=6; crawler=0 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=11 crawler=388 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=12 crawler=389 pagine=500",
     "LNP B: calendario=0 squadre=0 news=18 crawler=551 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
