@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-30T23:27:36+00:00",
+  "updated_at": "2026-12-31T03:50:45+00:00",
   "games": [
     {
       "date": "2026-01-11",
@@ -12439,6 +12439,16 @@
     {
       "date": "2027-01-03",
       "time": "18:00",
+      "home": "Moncada Energy Agrigento",
+      "away": "Redel Reggio Calabria",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP web"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "18:00",
       "home": "Paffoni Fulgor Basket Omegna",
       "away": "LTC Group Sangiorgese Basket",
       "competition": "B",
@@ -16737,6 +16747,16 @@
       "competition": "LBA",
       "competition_label": "LBA Serie A",
       "watch": "LBA TV"
+    },
+    {
+      "date": "2027-02-17",
+      "time": "20:30",
+      "home": "FABO Herons Montecatini",
+      "away": "Felice Scandone Avellino",
+      "competition": "B",
+      "competition_label": "Serie B Nazionale",
+      "watch": "LNP Pass",
+      "source": "LNP web"
     },
     {
       "date": "2027-02-17",
@@ -22781,17 +22801,17 @@
   "source_report": [
     "FIP Serie A: 2 gare, orari=2; crawler=0 pagine=500",
     "FIP A2: 0 gare, orari=0; crawler=0 pagine=500",
-    "LNP A2: calendario=0 squadre=0 news=21 crawler=388 pagine=500",
-    "LNP B: calendario=0 squadre=0 news=31 crawler=550 pagine=500",
+    "LNP A2: calendario=0 squadre=0 news=19 crawler=388 pagine=500",
+    "LNP B: calendario=0 squadre=0 news=17 crawler=552 pagine=500",
     "LBA: calendario=0 squadre=0 gare=0 news=0 crawler=0 pagine=500",
     "PDF fallback: 0 gare lette, 0 orari mancanti completati",
     "EuroLeague ufficiale: 0 gare",
     "EuroCup ufficiale: 0 gare",
     "Fonti: scansione strutturale siti ufficiali FIP/LNP/LBA + EuroLeague/EuroCup; PDF solo fallback orario",
     "Controllo duplicati: 0",
-    "Orari acquisiti: LBA=32/343, A2=519/631, B=665/791, EUROLEAGUE=380/380, EUROCUP=224/224",
+    "Orari acquisiti: LBA=32/343, A2=519/631, B=667/793, EUROLEAGUE=380/380, EUROCUP=224/224",
     "ATTENZIONE LBA: gare future senza orario=207",
-    "ATTENZIONE A2: gare future senza orario=58",
-    "ATTENZIONE B: gare future senza orario=66"
+    "ATTENZIONE A2: gare future senza orario=57",
+    "ATTENZIONE B: gare future senza orario=64"
   ]
 }
